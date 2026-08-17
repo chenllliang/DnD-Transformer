@@ -1,3 +1,5 @@
+
+
 # DnD-Transformer: ✨ A Spark of Vision-Language Intelligence
 
 
@@ -33,6 +35,7 @@ What's New?
 
 
 
+
 ## Models
 
 ### DnD-Tokenizers (VQVAE-Checkpoints)
@@ -60,9 +63,6 @@ What's New?
 
 
 
-
-
-
 ### DnD-Transformers (GPT-Checkpoints)
 
 
@@ -84,8 +84,6 @@ What's New?
 | Code Shape | Image Size | Model Size | Link | 
 |:---:|:---:|:---:|:---:|
 | 16x16x8 | 256x256 | XXL | [🤗](https://huggingface.co/leonardPKU/DnD-Transformer/tree/main/trained_dnd_transformer_arxiv_image_8layer/XXL) |  
-
-
 
 
 
@@ -126,8 +124,6 @@ bash ./scripts/sampling_dnd_transformer_arxiv_image.sh # edit the address for vq
 
 
 
-
-
 ## Training
 
 ### Training VQVAEs
@@ -160,7 +156,7 @@ sh ./scripts/rOCR.sh
 Or
 
 ```bash
-python infer_gt_ModelParallel_qwen.py \
+python infer_gt_DataParallel_qwen.py \
 --batch_size 16 \
 --gt_dir <gt_dir> \
 --images_dir <images_dir> \
@@ -196,5 +192,3 @@ Thanks to [RQVAE](https://github.com/kakaobrain/rq-vae-transformer) and [LlamaGe
       url={https://arxiv.org/abs/2410.01912}, 
 }
 ```
-
-
